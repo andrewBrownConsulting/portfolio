@@ -7,7 +7,18 @@ const Card = ({ title, description, imageSrc }) => {
   // Implement the UI for the Card component according to the instructions.
   // You should be able to implement the component with the elements imported above.
   // Feel free to import other UI components from Chakra UI if you wish to.
-  return null;
+  return (
+    <VStack bg='white' color='black' px={4} py={4} rounded='md'>
+      <Image src={imageSrc} rounded='md'></Image>
+      <Heading>{title}</Heading>
+      <Text size='md'>{description}</Text>
+      <HStack>
+        <Text size='md'>Find Out More</Text> <FontAwesomeIcon icon={faArrowRight} size="1x" />
+      </HStack>
+    </VStack>
+
+  )
 };
+
 
 export default Card;

@@ -15,8 +15,13 @@ const LandingSection = () => (
     isDarkBackground
     backgroundColor="#2A4365"
   >
-
-  </FullScreenSection>
+    <VStack>
+      <Avatar src='https://i.pravatar.cc/150?img=7' size='2x' />
+      <Heading size='md'>{greeting}</Heading>
+      <Heading>{bio1}</Heading>
+      <Heading>{bio2}</Heading>
+    </VStack>
+  </FullScreenSection >
 );
 
 export default LandingSection;
